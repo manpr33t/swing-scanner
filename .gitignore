@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+report.html
+scan.csv
+paper_trades.csv
+.DS_Store

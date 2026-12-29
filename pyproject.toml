@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swing-scanner"
+version = "0.2.0"
+description = "Explainable, clone-and-run stock swing scanner with a paper-trading dashboard (TSX + US, no API key)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["stocks", "tsx", "swing-trading", "paper-trading", "technical-analysis", "dashboard"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[project.urls]
+Homepage = "https://github.com/manpr33t/swing-scanner"
+Issues = "https://github.com/manpr33t/swing-scanner/issues"
+
+[project.scripts]
+swing-scanner = "swing_scanner.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

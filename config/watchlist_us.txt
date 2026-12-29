@@ -1,0 +1,21 @@
+# Liquid US names. Edit freely — one per line.
+AAPL
+MSFT
+NVDA
+AMZN
+GOOGL
+META
+AVGO
+JPM
+V
+UNH
+XOM
+HD
+PG
+MA
+COST
+MRK
+PEP
+ADBE
+CRM
+NFLX

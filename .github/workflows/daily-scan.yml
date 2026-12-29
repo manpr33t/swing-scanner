@@ -1,0 +1,26 @@
+name: Daily scan
+# Weekdays 13:30 UTC (~8:30 a.m. ET). Fork it, enable Actions, get a daily dashboard.
+on:
+  schedule:
+    - cron: "30 13 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scan TSX watchlist
+        run: python scan.py --market tsx --top 10
+      - name: Upload dashboard + paper-trade log
+        uses: actions/upload-artifact@v4
+        with:
+          name: swing-scan-${{ github.run_id }}
+          path: |
+            report.html
+            scan.csv
+            paper_trades.csv

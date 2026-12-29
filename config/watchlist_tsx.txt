@@ -1,0 +1,21 @@
+# Liquid TSX names (Yahoo symbols). Edit freely — one per line.
+SHOP.TO
+RY.TO
+TD.TO
+ENB.TO
+CNQ.TO
+CP.TO
+CNR.TO
+BN.TO
+ATD.TO
+CSU.TO
+WCN.TO
+TRI.TO
+MFC.TO
+BNS.TO
+BMO.TO
+SU.TO
+CVE.TO
+ABX.TO
+WPM.TO
+FTS.TO
